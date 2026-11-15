@@ -2,6 +2,11 @@
 
 Nepal Premier League fan website in the `dadalupendra/portfolio` repository.
 
+## Full-stack companion
+
+- [Open NPL — My Cricket Hub](https://npl-dadal-fullstack.expertwarbler.chatgpt.site) (owner sign-in required).
+- [Full-stack source and setup guide](./fullstack/) — responsive PWA, scorebook API, D1 database migrations and tests.
+
 ## Project files
 
 - `index.html` — the existing website, including the GitHub Pages hosting adjustments.
