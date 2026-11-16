@@ -1,0 +1,1421 @@
+{
+  "season": 2026,
+  "players": [
+    {
+      "team": "biratnagar",
+      "name": "Aayush Neupane",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/aayush-neupane-qkm",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "biratnagar",
+      "name": "Andre Russell",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/andre-russell-4u",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/405300/405306.2.png",
+      "source": "https://www.cricinfo.com/team/west-indies-4/fan-ratings/13"
+    },
+    {
+      "team": "biratnagar",
+      "name": "Angelo Mathews",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/angelo-mathews-5y",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/355600/355644.2.png",
+      "source": "https://www.cricinfo.com/team/sri-lanka-8/fan-ratings/13"
+    },
+    {
+      "team": "biratnagar",
+      "name": "Aprajit Poudel",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/aprajit-poudel-fva",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "biratnagar",
+      "name": "Basir Ahamad",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/basir-ahmad-8pe",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/413500/413535.2.png",
+      "source": "https://www.cricinfo.com/team/biratnagar-kings-npl-1462631/fan-ratings/13"
+    },
+    {
+      "team": "biratnagar",
+      "name": "Charith Asalanka",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/charith-asalanka-4xr",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "biratnagar",
+      "name": "Dilsad Ali",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/dilsad-ali-fvc",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "biratnagar",
+      "name": "Imran Sheikh",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/imran-sheikh-je0",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "biratnagar",
+      "name": "Isuru Udana",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/isuru-udana",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "biratnagar",
+      "name": "Lokesh Bam",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/lokesh-bahadur-bam-72y",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/414400/414433.5.png",
+      "source": "https://www.cricinfo.com/team/biratnagar-kings-npl-1462631/fan-ratings/13"
+    },
+    {
+      "team": "biratnagar",
+      "name": "Narayan Joshi",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/narayan-joshi-726",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/378400/378432.1.png",
+      "source": "https://www.cricinfo.com/team/biratnagar-kings-npl-1462631/fan-ratings/13"
+    },
+    {
+      "team": "biratnagar",
+      "name": "Naren Saud",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/naren-saud-fu7",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "biratnagar",
+      "name": "Pratik Shrestha",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/pratik-shrestha-fu4",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "biratnagar",
+      "name": "Pratis GC",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/pratis-gc-72s",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/392100/392141.2.png",
+      "source": "https://www.cricinfo.com/team/biratnagar-kings-npl-1462631/fan-ratings/13"
+    },
+    {
+      "team": "biratnagar",
+      "name": "Rupesh Singh",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/rupesh-singh-fug",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "biratnagar",
+      "name": "Sandeep Lamichhane",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/sandeep-lamichhane-cn",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/330400/330467.1.png",
+      "source": "https://www.cricinfo.com/team/biratnagar-kings-npl-1462631/fan-ratings/13"
+    },
+    {
+      "team": "biratnagar",
+      "name": "Shehan Jayasuriya",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/shehan-jayasuriya-nq",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "biratnagar",
+      "name": "Shubham Ranjane",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/shubham-ranjane-et",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/413500/413542.2.png",
+      "source": "https://www.cricinfo.com/team/usa-11/fan-ratings/13"
+    },
+    {
+      "team": "biratnagar",
+      "name": "Subash Bhandari",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/subash-bhandari-d12",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "biratnagar",
+      "name": "Sujan Thapaliya",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/sujan-thapaliya-jfa",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "chitwan",
+      "name": "Arjun Saud",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/arjun-saud-7su",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/362500/362503.4.jpg",
+      "source": "https://www.cricinfo.com/team/chitwan-rhinos-npl-1462633/fan-ratings/13"
+    },
+    {
+      "team": "chitwan",
+      "name": "Ashok Dhami",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/ashok-dhami-i1o",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "chitwan",
+      "name": "Bibek Yadav",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/bibek-kumar-yadav-730",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "chitwan",
+      "name": "Bipin Rawal",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/bipin-rawal-72w",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "chitwan",
+      "name": "Dan Mousley",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/dan-mousley-472",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100_2x/lsci/db/PICTURES/CMS/390600/390603.5.png",
+      "source": "https://www.cricinfo.com/team/chitwan-rhinos-npl-1462633/fan-ratings/13"
+    },
+    {
+      "team": "chitwan",
+      "name": "Dawid Malan",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/dawid-malan-g0",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/323000/323003.1.png",
+      "source": "https://www.cricinfo.com/team/chitwan-rhinos-npl-1462633/fan-ratings/13"
+    },
+    {
+      "team": "chitwan",
+      "name": "Deepak Bohara",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/deepak-bohara-d13",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "chitwan",
+      "name": "Dev Khanal",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/dev-khanal-72l",
+      "image": "https://nepalpremierleague.site/img/players/dev-khanal.webp",
+      "source": "https://nepalpremierleague.site/players/dev-khanal"
+    },
+    {
+      "team": "chitwan",
+      "name": "Gautam KC",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/gautam-kc-72p",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "chitwan",
+      "name": "Hasan Ali",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/hasan-ali-hq",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "chitwan",
+      "name": "Kaleem Sana",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/kaleem-sana-3os",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/392100/392155.2.png",
+      "source": "https://www.cricinfo.com/team/canada-17/fan-ratings/13"
+    },
+    {
+      "team": "chitwan",
+      "name": "Kamal Airee",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/kamal-singh-airee-69n",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100_2x/lsci/db/PICTURES/CMS/392100/392143.2.png",
+      "source": "https://www.cricinfo.com/team/chitwan-rhinos-npl-1462633/squads"
+    },
+    {
+      "team": "chitwan",
+      "name": "Kamil Mishara",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/kamil-mishara-17b",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "chitwan",
+      "name": "Kushal Malla",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/kushal-malla-122",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/387300/387329.5.png",
+      "source": "https://www.cricinfo.com/team/chitwan-rhinos-npl-1462633/fan-ratings/13"
+    },
+    {
+      "team": "chitwan",
+      "name": "Mohammad Nawaz",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/mohammad-nawaz-lu",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "chitwan",
+      "name": "Mousom Dhakal",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/mousom-dhakal-72k",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "chitwan",
+      "name": "Ranjit Kumar",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/ranjit-kumar-fuh",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "chitwan",
+      "name": "Ravi Bopara",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/ravi-bopara-83",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/316500/316536.1.png",
+      "source": "https://www.cricinfo.com/team/england-1/fan-ratings/13"
+    },
+    {
+      "team": "chitwan",
+      "name": "Rijan Dhakal",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/rijan-dhakal-72a",
+      "image": "https://nepalpremierleague.site/img/players/rijan-dhakal.webp",
+      "source": "https://nepalpremierleague.site/players/rijan-dhakal"
+    },
+    {
+      "team": "chitwan",
+      "name": "Salahuddin Khan",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/salahuddin-khan-g6g",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "chitwan",
+      "name": "Sikandar Raza",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/sikandar-raza-fo",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/392200/392219.2.png",
+      "source": "https://www.cricinfo.com/team/zimbabwe-9/fan-ratings/13"
+    },
+    {
+      "team": "chitwan",
+      "name": "Tom Taylor",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/tom-taylor-3lf",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "chitwan",
+      "name": "Usama Mir",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/usama-mir-1dv",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Aaditya Mahata",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/aaditya-mahata-m7w",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Abhisekh Tiwari",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/abhishek-tiwari-qjg",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Amar Routela",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/amar-routela-6z4",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Anil Sah",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/anil-sah-yr",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/386900/386934.5.png",
+      "source": "https://www.cricinfo.com/team/janakpur-bolts-npl-1462595/fan-ratings/13"
+    },
+    {
+      "team": "janakpur",
+      "name": "Ashutosh Pandey",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/ashutosh-pandey-qjh",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Bikash Agri",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/bikash-agri-72h",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Bishal Kumar Patel",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/bishal-kumar-patel-qjf",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Bishal Shusling",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/bishal-shusling-g6j",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Harmeet Singh",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/harmeet-singh-9y",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/392100/392122.2.png",
+      "source": "https://www.cricinfo.com/team/usa-11/fan-ratings/13"
+    },
+    {
+      "team": "janakpur",
+      "name": "Harry Tector",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/harry-tector",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Hunain Shah",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/hunain-shah-9i9",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Iftikhar Ahmed",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/iftikhar-ahmed-10z",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "James Neesham",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/jimmy-neesham-12x",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/383100/383171.1.png",
+      "source": "https://www.cricinfo.com/team/janakpur-bolts-npl-1462595/fan-ratings/13"
+    },
+    {
+      "team": "janakpur",
+      "name": "Kusal Perera",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/kusal-perera-fd",
+      "image": "https://a.espncdn.com/i/headshots/cricket/players/full/300631.png",
+      "source": "https://www.espncricinfo.com/ci/engine/match/1558586.html"
+    },
+    {
+      "team": "janakpur",
+      "name": "Lalit Rajbanshi",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/lalit-rajbanshi-124",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/321700/321747.1.png",
+      "source": "https://www.cricinfo.com/team/janakpur-bolts-npl-1462595/fan-ratings/13"
+    },
+    {
+      "team": "janakpur",
+      "name": "Maaz Sadaqat",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/maaz-sadaqat-7my",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Mayan Yadav",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/mayan-yadav-fv4",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Moeen Ali",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/moeen-ali-b8",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100_2x/lsci/db/PICTURES/CMS/383100/383142.1.png",
+      "source": "https://www.cricinfo.com/team/janakpur-bolts-npl-1462595/fan-ratings/13"
+    },
+    {
+      "team": "janakpur",
+      "name": "Parvez Hossain Emon",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/parvez-hossain-emon",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Rahul Yadav",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/rahul-yadav-qkx",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Rit Gautam",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/rit-gautam-72x",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Ryan Burl",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/ryan-burl",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Saif Hassan",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/saif-hassan-13u",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Santosh Karki",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/santosh-karki-7sd",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "janakpur",
+      "name": "Trit Raj Das",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/trit-raj-das-fua",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "karnali",
+      "name": "Akbar Ali",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/akbar-ali-15z",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "karnali",
+      "name": "Ariful Islam",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/ariful-islam-9m2",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "karnali",
+      "name": "Bipin Sharma",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/bipin-sharma-g6k",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "karnali",
+      "name": "David Miller",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/david-miller-54",
+      "image": "https://a.espncdn.com/i/headshots/cricket/players/full/321777.png",
+      "source": "https://www.espncricinfo.com/ci/engine/match/1558608.html"
+    },
+    {
+      "team": "karnali",
+      "name": "Deepak Dumre",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/deepak-dumre-d0z",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "karnali",
+      "name": "Dipendra Rawat",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/dipendra-rawat-72f",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "karnali",
+      "name": "Diwan Pun",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/diwan-pun-qko",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "karnali",
+      "name": "Gulsan Jha",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/gulshan-jha-7sa",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/391200/391219.2.png",
+      "source": "https://www.cricinfo.com/team/karnali-yaks-npl-1462635/fan-ratings/13"
+    },
+    {
+      "team": "karnali",
+      "name": "Hikmat Shahi",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/hikmat-shahi-qkp",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "karnali",
+      "name": "Hussain Talat",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/hussain-talat-1cv",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/322100/322152.1.png",
+      "source": "https://www.cricinfo.com/team/pakistan-7/fan-ratings/13"
+    },
+    {
+      "team": "karnali",
+      "name": "Jishan Alam",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/jishan-alam-7kv",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "karnali",
+      "name": "Mark Watt",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/mark-watt-km",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/320300/320372.1.png",
+      "source": "https://www.cricinfo.com/team/scotland-30/fan-ratings/13"
+    },
+    {
+      "team": "karnali",
+      "name": "Nandan Yadav",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/nandan-yadav-6za",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/413500/413538.2.png",
+      "source": "https://www.cricinfo.com/team/karnali-yaks-npl-1462635/fan-ratings/13"
+    },
+    {
+      "team": "karnali",
+      "name": "Pawan Sarraf",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/pawan-sarraf-yv",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/330400/330465.1.png",
+      "source": "https://www.cricinfo.com/team/karnali-yaks-npl-1462635/fan-ratings/13"
+    },
+    {
+      "team": "karnali",
+      "name": "Sachin Sharma",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/sachin-sharma-qji",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "karnali",
+      "name": "Sahibzada Farhan",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/sahibzada-farhan-n0",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "karnali",
+      "name": "Shubh Kansakar",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/shubh-kansakar-fuf",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "karnali",
+      "name": "Sompal Kami",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/sompal-kami-z3",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/330400/330477.1.png",
+      "source": "https://www.cricinfo.com/team/karnali-yaks-npl-1462635/fan-ratings/13"
+    },
+    {
+      "team": "karnali",
+      "name": "Surya Tamang",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/surya-tamang-6zi",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "karnali",
+      "name": "Unish Thakuri",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/unish-singh-thakuri-fud",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "karnali",
+      "name": "Yuvraj Khatri",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/yuvraj-khatri-fv5",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Bhim Sharki",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/bhim-sharki-4o3",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "David Warner",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/david-warner-4o",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/316500/316589.1.png",
+      "source": "https://www.cricinfo.com/team/australia-2/fan-ratings/13"
+    },
+    {
+      "team": "kathmandu",
+      "name": "Dayanand Mandal",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/dayanand-mandal-fv9",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Dev Shah",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/dev-shah-6zf",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Dushan Hemantha",
+      "role": "Allrounder",
+      "url": "https://www.cricinfo.com/ci/content/player/721041.html",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Ganesh Gautam",
+      "role": "Player",
+      "url": "https://www.cricpointer.com/players/ganesh-gautam",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Harishankar Shah",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/harishankar-shah-6ze",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Jahandad Khan",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/jahandad-khan-cqd",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Karan KC",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/karan-kc-yt",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/330400/330442.1.png",
+      "source": "https://www.cricinfo.com/team/kathmandu-gorkhas-npl-1462632/fan-ratings/13"
+    },
+    {
+      "team": "kathmandu",
+      "name": "Krishna Paudel",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/krishna-paudel-qjj",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "KS Bharat",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/ks-bharat-bx",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Mohammad Aadil Alam",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/mohammad-aadil-alam-7sj",
+      "image": "https://nepalpremierleague.site/img/players/mohammad-aadil-alam.webp",
+      "source": "https://nepalpremierleague.site/players/mohammad-aadil-alam"
+    },
+    {
+      "team": "kathmandu",
+      "name": "Prasiddha Jaishi",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/prasiddha-jaishi-qjk",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Rashid Khan",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/rashid-khan-6z2",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/413900/413971.1.png",
+      "source": "https://www.cricinfo.com/team/kathmandu-gorkhas-npl-1462632/fan-ratings/13"
+    },
+    {
+      "team": "kathmandu",
+      "name": "Ripon Mondol",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/ripon-mondol-7kp",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Sahan Arachchige",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/sahan-arachchige-4xn",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Sahil Patel",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/sahil-patel-i1l",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Sam Heazlett",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/sam-heazlett-1zm",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/390700/390784.2.png",
+      "source": "https://www.cricinfo.com/team/australia-2/fan-ratings/13"
+    },
+    {
+      "team": "kathmandu",
+      "name": "Santosh Yadav",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/santosh-yadav-72v",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Shahab Alam",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/shahab-alam-69o",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Smit Patel",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/smit-patel-4uh",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Sonu Devkota",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/sonu-devkota-72r",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Sumit Maharjan",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/sumit-maharjan-6yv",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "Suryanshu Koirala",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/suryanshu-koirala-qjl",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "kathmandu",
+      "name": "William Bosisto",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/william-bosisto",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/148100/148149.1.jpg",
+      "source": "https://www.cricinfo.com/team/karnali-yaks-npl-1462635/fan-ratings/13"
+    },
+    {
+      "team": "lumbini",
+      "name": "Aakash Tripathi",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/aakash-tripathi-d0y",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "lumbini",
+      "name": "Aasif Sheikh",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/aasif-sheikh-69p",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/392100/392138.2.png",
+      "source": "https://www.cricinfo.com/team/janakpur-bolts-npl-1462595/fan-ratings/13"
+    },
+    {
+      "team": "lumbini",
+      "name": "Abhishesh Gautam",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/abhishesh-gautam-fuz",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "lumbini",
+      "name": "Ajay Kumar Chauhan",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/ajay-kumar-chauhan-qjm",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "lumbini",
+      "name": "Ali Sheikh",
+      "role": "Batting allrounder",
+      "url": "https://www.cricinfo.com/ci/content/player/1193309.html",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "lumbini",
+      "name": "Arniko Yadav",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/arniko-yadav-fue",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "lumbini",
+      "name": "D'Arcy Short",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/d-arcy-short-j8",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/321500/321571.2.png",
+      "source": "https://www.cricinfo.com/team/lumbini-lions-npl-1462638/fan-ratings/13"
+    },
+    {
+      "team": "lumbini",
+      "name": "Dilip Nath",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/dilip-nath-6ol",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "lumbini",
+      "name": "Dinesh Adhikari",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/dinesh-adhikari-316",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "lumbini",
+      "name": "Durgesh Gupta",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/durgesh-gupta-72i",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "lumbini",
+      "name": "Grant Stewart",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/grant-stewart",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "lumbini",
+      "name": "Karan Magar",
+      "role": "Unknown",
+      "url": "https://www.cricinfo.com/ci/content/player/1422187.html",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "lumbini",
+      "name": "Kishor Mahato",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/kishore-mahato-6zb",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/393400/393470.2.png",
+      "source": "https://www.cricinfo.com/team/janakpur-bolts-npl-1462595/fan-ratings/13"
+    },
+    {
+      "team": "lumbini",
+      "name": "Niroshan Dickwella",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/niroshan-dickwella-fh",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/319800/319881.1.png",
+      "source": "https://www.cricinfo.com/team/lumbini-lions-npl-1462638/fan-ratings/13"
+    },
+    {
+      "team": "lumbini",
+      "name": "Rohit Paudel",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/rohit-paudel-4g6",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/386700/386763.5.png",
+      "source": "https://www.cricinfo.com/team/lumbini-lions-npl-1462638/fan-ratings/13"
+    },
+    {
+      "team": "lumbini",
+      "name": "Ruben Trumpelmann",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/ruben-trumpelmann-68b",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/348600/348607.1.png",
+      "source": "https://www.cricinfo.com/team/lumbini-lions-npl-1462638/fan-ratings/13"
+    },
+    {
+      "team": "lumbini",
+      "name": "Shadley van Schalkwyk",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/shadley-van-schalkwyk-1g2",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/392100/392116.2.png",
+      "source": "https://www.cricinfo.com/team/usa-11/fan-ratings/13"
+    },
+    {
+      "team": "lumbini",
+      "name": "Shamim Hossain",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/shamim-hossain-15s",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Shamim_cricketer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Shamim_cricketer.jpg"
+    },
+    {
+      "team": "lumbini",
+      "name": "Sher Malla",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/sher-malla-72d",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/413500/413537.2.png",
+      "source": "https://www.cricinfo.com/team/janakpur-bolts-npl-1462595/fan-ratings/13"
+    },
+    {
+      "team": "lumbini",
+      "name": "Sundeep Jora",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/sundeep-jora-ys",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/392100/392140.2.png",
+      "source": "https://www.cricinfo.com/team/nepal-33/fan-ratings/13"
+    },
+    {
+      "team": "lumbini",
+      "name": "Tilak Bhandari",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/tilak-raj-bhandari-7sk",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Aakash Chand",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/aakash-chand-72e",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Arjun Gharti",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/arjun-gharti-fuc",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Arjun Kumal",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/arjun-kumal-731",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Bibek Magar",
+      "role": "Player",
+      "url": "https://www.cricpointer.com/players/bibek-magar",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Bibek Rana Magar",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/bibek-rana-magar-qjn",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Bipin Acharya",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/bipin-acharya-m7a",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Bipin Khatri",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/bipin-khatri-6z9",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/415000/415095.1.png",
+      "source": "https://www.cricinfo.com/team/pokhara-avengers-npl-1462637/fan-ratings/13"
+    },
+    {
+      "team": "pokhara",
+      "name": "Chamika Karunaratne",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/chamika-karunaratne-ic",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Chamika.jpg/500px-Chamika.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:Chamika.jpg"
+    },
+    {
+      "team": "pokhara",
+      "name": "Dhananjaya Lakshan",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/dhananjaya-lakshan-4xo",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/326500/326530.3.png",
+      "source": "https://www.cricinfo.com/team/sri-lanka-8/fan-ratings/13"
+    },
+    {
+      "team": "pokhara",
+      "name": "Dinesh Kharel",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/dinesh-kharel-fu9",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Kiran Thagunna",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/kiran-thagunna-g6w",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Kushal Bhurtel",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/kushal-bhurtel-69m",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/330400/330443.1.png",
+      "source": "https://www.cricinfo.com/team/pokhara-avengers-npl-1462637/fan-ratings/13"
+    },
+    {
+      "team": "pokhara",
+      "name": "Mahedi Hasan",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/mahedi-hasan-lz",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/380200/380237.1.png",
+      "source": "https://www.cricinfo.com/team/bangladesh-25/fan-ratings/13"
+    },
+    {
+      "team": "pokhara",
+      "name": "Mohammad Saifuddin",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/mohammad-saifuddin-n4",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/322800/322800.1.png",
+      "source": "https://www.cricinfo.com/team/bangladesh-25/fan-ratings/13"
+    },
+    {
+      "team": "pokhara",
+      "name": "Pratik Pokhrel",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/pratik-pokharel-je2",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Ramesh Mendis",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/ramesh-mendis",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Sadeera Samarawickrama",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/sadeera-samarawickrama-mz",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Sagar Dhakal",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/sagar-dhakal-6yy",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Shakib Al Hasan",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/shakib-al-hasan-5i",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Shakib_Al_Hasan_%284%29_%28cropped%29.jpg/500px-Shakib_Al_Hasan_%284%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:Shakib_Al_Hasan_(4)_(cropped).jpg"
+    },
+    {
+      "team": "pokhara",
+      "name": "Sudip Aryal",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/sudip-aryal-g6x",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Sunny BK",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/sunny-bk-qjo",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "pokhara",
+      "name": "Yuvraaj Samra",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/yuvraaj-samra",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Aarif Sheikh",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/aarif-sheikh-10y",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/417100/417181.1.png",
+      "source": "https://www.cricinfo.com/team/nepal-33/fan-ratings/13"
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Abinash Bohara",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/abinash-bohara-z6",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/386700/386760.5.png",
+      "source": "https://www.cricinfo.com/team/sudur-paschim-royals-npl-1462636/fan-ratings/13"
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Anil Kharel",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/anil-kharel-72t",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Ayub Chand",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/ayub-chand-qjq",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Binod Bhandari",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/binod-bhandari-yu",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/321700/321740.1.png",
+      "source": "https://www.cricinfo.com/team/sudur-paschim-royals-npl-1462636/fan-ratings/13"
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Brandon McMullen",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/brandon-mcmullen-9mn",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/392100/392118.2.png",
+      "source": "https://www.cricinfo.com/team/scotland-30/fan-ratings/13"
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Dipak Bohra",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/dipak-bohra-d73",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Dipendra Singh Airee",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/dipendra-singh-airee-4ny",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/413500/413536.2.png",
+      "source": "https://www.cricinfo.com/team/sudur-paschim-royals-npl-1462636/fan-ratings/13"
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Fabian Allen",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/fabian-allen-l0",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Hemant Dhami",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/hemant-dhami-d10",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Hikmat Mahara",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/hikmat-mahara-mce",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Ishan Pandey",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/ishan-pandey-11b",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/321700/321743.1.png",
+      "source": "https://www.cricinfo.com/team/sudur-paschim-royals-npl-1462636/fan-ratings/13"
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Milan Bohra",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/milan-bohra-m9p",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Sachin Bhatt",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/sachin-bhatt-mat",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Saif Zaib",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/saif-zaib-3ip",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/391200/391277.2.png",
+      "source": "https://www.cricinfo.com/team/chitwan-rhinos-npl-1462633/fan-ratings/13"
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Scott Kuggeleijn",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/scott-kuggeleijn-mx",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/321300/321308.1.png",
+      "source": "https://www.cricinfo.com/team/sudur-paschim-royals-npl-1462636/fan-ratings/13"
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Sherfane Rutherford",
+      "role": "Batter",
+      "url": "https://www.cricpointer.com/players/sherfane-rutherford-eh",
+      "image": "https://img1.hscicdn.com/image/upload/f_auto,t_h_100/lsci/db/PICTURES/CMS/423400/423416.1.png",
+      "source": "https://www.cricinfo.com/team/west-indies-4/fan-ratings/13"
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Tek Raj Thalal",
+      "role": "Bowler",
+      "url": "https://www.cricpointer.com/players/tek-raj-thalal-qjr",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Tek Rawat",
+      "role": "Batter<!-- --> · Wicketkeeper",
+      "url": "https://www.cricpointer.com/players/tek-rawat-qjp",
+      "image": null,
+      "source": null
+    },
+    {
+      "team": "sudurpaschim",
+      "name": "Tharindu Ratnayake",
+      "role": "All-rounder",
+      "url": "https://www.cricpointer.com/players/tharindu-ratnayake-4xh",
+      "image": null,
+      "source": null
+    }
+  ]
+}

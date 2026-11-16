@@ -1,0 +1,34 @@
+{
+  "biratnagar": {
+    "logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_80/lsci/db/PICTURES/CMS/391900/391936.jpg",
+    "source": "https://www.espncricinfo.com/team/biratnagar-kings-npl-1462631"
+  },
+  "chitwan": {
+    "logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_80/lsci/db/PICTURES/CMS/409800/409831.png",
+    "source": "https://www.espncricinfo.com/team/chitwan-rhinos-npl-1462633"
+  },
+  "janakpur": {
+    "logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_80/lsci/db/PICTURES/CMS/409600/409664.png",
+    "source": "https://www.espncricinfo.com/team/janakpur-bolts-npl-1462595"
+  },
+  "karnali": {
+    "logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_80/lsci/db/PICTURES/CMS/392000/392046.png",
+    "source": "https://www.espncricinfo.com/team/karnali-yaks-npl-1462635"
+  },
+  "kathmandu": {
+    "logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_80/lsci/db/PICTURES/CMS/409300/409375.png",
+    "source": "https://www.espncricinfo.com/team/kathmandu-gorkhas-npl-1462632"
+  },
+  "lumbini": {
+    "logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_80/lsci/db/PICTURES/CMS/409300/409382.png",
+    "source": "https://www.espncricinfo.com/team/lumbini-lions-npl-1462638"
+  },
+  "pokhara": {
+    "logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_80/lsci/db/PICTURES/CMS/409300/409376.png",
+    "source": "https://www.espncricinfo.com/team/pokhara-avengers-npl-1462637"
+  },
+  "sudurpaschim": {
+    "logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_80/lsci/db/PICTURES/CMS/391900/391989.png",
+    "source": "https://www.espncricinfo.com/team/sudur-paschim-royals-npl-1462636"
+  }
+}

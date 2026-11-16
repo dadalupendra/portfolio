@@ -7,6 +7,7 @@ A full-stack companion to the existing `portfolio/npl-2026` website. The origina
 - **Frontend:** React and TypeScript, responsive layouts, English/Nepali UI, night/day appearance.
 - **Backend:** same-origin Worker API with request limits, validation, parameterized SQL and per-account authorization.
 - **Database:** Cloudflare D1 (SQLite), provisioned by Sites, with committed Drizzle migrations.
+- **Teams and players:** public searchable NPL 2026 directory at `/squads` with eight team crests, player profile links and source-linked photos where available.
 - **Account:** platform-managed ChatGPT sign-in; private favourites, preferences and manual scorebook sessions follow the same account across devices.
 - **Scoring:** two innings, runs/wickets/extras, undo, early innings closure, target and result calculation on the server. Revision checks prevent concurrent devices from silently overwriting each other. A repeated create request with the same UUID is idempotent. Match JSON export is available.
 - **Reports:** the backend fetches the fixed ESPNcricinfo RSS URL at most once per minute per shared cache and backs off after failures. Each report links to the provider. The stored fetch time is not advanced on failure. No match data is fabricated when the source is missing.
@@ -68,7 +69,7 @@ Writes require authenticated identity, same-origin requests and bounded JSON. Ow
 
 ## Deployment
 
-Source is maintained in this GitHub subdirectory and the Sites source repository. The hosted app uses the Site ID in `.openai/hosting.json`. Publication preserves the Site's access policy. The new Site starts owner-private; change access only deliberately. GitHub Pages can host the original static archive but cannot execute this backend or D1 database.
+Source is maintained in this GitHub subdirectory and the Sites source repository. The hosted app uses the Site ID in `.openai/hosting.json`. Publication preserves the Site's access policy. The Site is public for browsing. Cloud scorebook and saved settings still require sign-in. The original GitHub Pages entry links to the hosted full-stack app. GitHub Pages can host the original static archive but cannot execute this backend or D1 database.
 
 ## Sources
 

@@ -4,12 +4,15 @@ Nepal Premier League fan website in the `dadalupendra/portfolio` repository.
 
 ## Full-stack companion
 
-- [Open NPL — My Cricket Hub](https://npl-dadal-fullstack.expertwarbler.chatgpt.site) (owner sign-in required).
+- [Open NPL — My Cricket Hub](https://npl-dadal-fullstack.expertwarbler.chatgpt.site) (public browsing; sign-in only for personal saves).
 - [Full-stack source and setup guide](./fullstack/) — responsive PWA, scorebook API, D1 database migrations and tests.
+
+- [Teams and player photos](https://npl-dadal-fullstack.expertwarbler.chatgpt.site/squads) — the eight franchises and their source-linked rosters.
 
 ## Project files
 
-- `index.html` — the existing website, including the GitHub Pages hosting adjustments.
+- `index.html` — opens the public NPL app from the original GitHub Pages URL.
+- `archive.html` — the original GitHub Pages site and its local scorer. It stays on the same origin for existing browser data.
 - `source/NPL-2026-Complete.zip` — the exact archive uploaded by the project owner. It contains `NPL-2026-Complete.html`.
 - `.gitignore` — excludes local credentials, editor files, logs, and generated dependencies.
 
