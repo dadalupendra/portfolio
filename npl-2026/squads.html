@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ne">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NPL 2026 टोली, लोगो र वास्तविक खेलाडीका फोटो।">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src https://img1.hscicdn.com https://a.espncdn.com https://nepalpremierleague.site https://upload.wikimedia.org https://thumb.wikimedia.org; base-uri 'none'; form-action 'none'">
+  <title>NPL 2026 | टोली र खेलाडीका फोटो</title>
+  <link rel="stylesheet" href="./squads.css">
+  <script src="./squads.js" defer></script>
+</head>
+<body>
+  <main>
+    <nav aria-label="NPL">
+      <a href="./">← NPL गृहपृष्ठ</a>
+      <a href="./?view=matches">खेल र स्कोर</a>
+      <a href="./?view=scorer">स्कोरबुक</a>
+    </nav>
+    <h1>NPL २०२६ टोली र खेलाडी</h1>
+    <div class="filters">
+      <label>खेलाडी खोज्नुहोस् <input id="query" type="search" placeholder="जस्तै Sandeep" disabled></label>
+      <label>टोली <select id="team" disabled><option value="">सबै टोली</option></select></label>
+    </div>
+    <p id="status" role="status">टोली र खेलाडीको सूची लोड हुँदैछ…</p>
+    <div id="rosters"></div>
+    <noscript><p>सूची हेर्न ब्राउजरमा JavaScript खोल्नुहोस्।</p></noscript>
+  </main>
+</body>
+</html>
